@@ -522,5 +522,6 @@ a u Nodeu 22 još ispisuje upozorenje da je eksperimentalan.
 ## Još nije napravljeno
 
 Devizni računi i izvodi, izravna veza s bankom, ključevi za API izvan MCP-a te automatske kopije.
+Šifre ispostava Porezne uprave upisuju se ručno, jer službeni popis šifri nije pronađen.
 Ponovno otvaranje zaključenog razdoblja zasad nije moguće.
 Kontni plan u testovima služi samo kao primjer. Pravila, osobito zaključna knjiženja, treba potvrditi računovođa.

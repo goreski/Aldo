@@ -1,10 +1,14 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="logo/logo-tamna-podloga.svg"><img src="logo/logo.svg" alt="Aldo" width="260"></picture></p>
 
+<p align="center"><a href="https://goreski.github.io/Aldo/"><img src="logo/gumb-proba.svg" alt="Isprobajte Aldo u pregledniku" width="380"></a></p>
+
+<p align="center">Bez instalacije i prijave, s izmišljenim podacima · <a href="https://goreski.github.io/Aldo/">Try it in your browser</a></p>
+
 **AI-first knjigovodstvo. Zauvijek otvorenog koda.**
 
 Cilj je potpuno otvorena aplikacija za knjigovodstvo pojedinca, obrta, tvrtke i proračunskog korisnika u Hrvatskoj. AI agent čita dokumente i predlaže knjiženja, a u knjige ulazi samo ono što odobri osoba. Podaci ostaju na vašem računalu ili serveru.
 
-*Aldo is open source, AI-first accounting for individuals, businesses and public sector bodies in Croatia. The interface is available in Croatian and English. [Try it in your browser](https://goreski.github.io/Aldo/). [Contributions are welcome](CONTRIBUTING.md).*
+*Aldo is open source, AI-first accounting for individuals, businesses and public sector bodies in Croatia. The interface is available in Croatian and English. [Contributions are welcome](CONTRIBUTING.md).*
 
 > **Aldo je beta, pa su greške još moguće.** Dio funkcija još nije isproban u stvarnom radu, a popis je [niže](#što-još-nije-isprobano). Nemojte ga koristiti kao jedini program za knjigovodstvo dok je u Beti: rezultate usporedite s programom koji već koristite i posavjetujte se s računovođom.
 
