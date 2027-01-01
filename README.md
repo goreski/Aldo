@@ -6,7 +6,7 @@ Cilj je potpuno otvorena aplikacija za knjigovodstvo pojedinca, obrta, tvrtke i 
 
 *Aldo is open source, AI-first accounting for individuals, businesses and public sector bodies in Croatia. The interface is available in Croatian and English. [Try it in your browser](https://goreski.github.io/Aldo/). [Contributions are welcome](CONTRIBUTING.md).*
 
-> **Aldo je beta, pa su greške još moguće.** Dio funkcija još nije isproban u stvarnom radu, a popis je [niže](#što-još-nije-isprobano). Nemojte ga koristiti kao jedini program za knjige: rezultate usporedite s programom koji već koristite i posavjetujte se s računovođom.
+> **Aldo je beta, pa su greške još moguće.** Dio funkcija još nije isproban u stvarnom radu, a popis je [niže](#što-još-nije-isprobano). Nemojte ga koristiti kao jedini program za knjigovodstvo: rezultate usporedite s programom koji već koristite i posavjetujte se s računovođom.
 
 ![Glavna knjiga u Aldu](web/upute/slike/izbornik.webp)
 
