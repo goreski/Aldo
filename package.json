@@ -57,7 +57,7 @@
     "fflate": "^0.8.4",
     "hono": "^5.0.5",
     "node-forge": "^1.5.0",
-    "nodemailer": "^10.6.5",
+    "nodemailer": "^11.1.0",
     "pdfjs-dist": "^6.5.438",
     "pg": "^8.23.1",
     "react": "^19.3.1",
