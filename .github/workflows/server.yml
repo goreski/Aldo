@@ -1,0 +1,21 @@
+name: server
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: [Dockerfile, .dockerignore, "server/**", "!server/*.md", src/namizje.ts, src/server/index.ts, src/vracanje.ts, .github/workflows/server.yml]
+permissions:
+  contents: read
+concurrency:
+  group: server-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  proba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy: { fail-fast: false, matrix: { baza: [postgres, sqlite] } }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version: 24 }
+      - run: node server/proba.ts ${{ matrix.baza }}

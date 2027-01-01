@@ -1,0 +1,120 @@
+name: instalacije
+on:
+  workflow_dispatch:
+    inputs:
+      sustav:
+        description: Za koje sustave
+        type: choice
+        options: [svi, Windows]
+        default: svi
+      izdanje:
+        description: Pripremi nacrt izdanja s ovim instalacijama
+        type: boolean
+        default: false
+  pull_request:
+    paths: [namizje/**, "!namizje/*.md", src/namizje.ts, .github/workflows/instalacije.yml]
+permissions:
+  contents: read
+concurrency:
+  group: instalacije-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  izradi:
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJSON(github.event_name == 'pull_request' && '[{"sustav":"Linux","na":"ubuntu-latest"}]' || inputs.sustav == 'Windows' && '[{"sustav":"Windows","na":"windows-latest"}]' || '[{"sustav":"Windows","na":"windows-latest"},{"sustav":"Linux","na":"ubuntu-latest"},{"sustav":"Mac-Apple-cip","na":"macos-latest"},{"sustav":"Mac-Intel","na":"macos-15-intel"}]') }}
+    name: ${{ matrix.sustav }}
+    runs-on: ${{ matrix.na }}
+    timeout-minutes: 30
+    defaults:
+      run: { shell: bash, working-directory: namizje }
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version: 24 }
+      - run: npm ci
+      - run: npm run izradi -- -c.mac.artifactName='Aldo-${{ matrix.sustav }}.${ext}'
+        env:
+          CSC_FOR_PULL_REQUEST: true
+      - run: npm run typecheck
+      - name: Proba na Windowsima
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          Start-Process -Wait instalacije/Aldo-Windows.exe /S
+          $program = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter Aldo.exe | Select-Object -First 1 -ExpandProperty FullName
+          Write-Output $program
+          Get-Service postgresql* | Set-Service -StartupType Manual -PassThru | Start-Service
+          $env:PGPASSWORD = 'root'
+          & "$env:PGBIN/psql" -h 127.0.0.1 -U postgres -c "create role aldo login password 'proba'" -c "create database aldo owner aldo"
+          if ($LASTEXITCODE) { exit 1 }
+          $env:ALDO_PROBA_BAZA = 'postgres://aldo:proba@127.0.0.1/aldo'
+          node proba.ts $program slike
+      - name: Nadogradnja na Windowsima
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          npx electron-builder --win --publish never '-c.extraMetadata.version=99.0.0' '-c.directories.output=nova'
+          if ($LASTEXITCODE) { exit 1 }
+          $program = Get-ChildItem "$env:LOCALAPPDATA/Programs" -Recurse -Filter Aldo.exe | Select-Object -First 1 -ExpandProperty FullName
+          node proba-nadogradnje.ts $program (Resolve-Path instalacije/Aldo-Windows.exe).Path nova
+      - name: Proba na Macu
+        if: runner.os == 'macOS'
+        run: |
+          hdiutil attach -nobrowse -mountpoint /tmp/aldo instalacije/*.dmg
+          cp -R /tmp/aldo/Aldo.app /Applications
+          codesign --verify --deep --strict /Applications/Aldo.app
+          plutil -extract LSMinimumSystemVersion raw /Applications/Aldo.app/Contents/Info.plist
+          if [ "$(uname -m)" = arm64 ]; then
+            brew install --quiet postgresql@17
+            pg=$(brew --prefix postgresql@17)/bin
+            "$pg/pg_ctl" -D "$(brew --prefix)/var/postgresql@17" -l /tmp/pg.log -w start
+            "$pg/psql" -d postgres -c "create role aldo login password 'proba'" -c "create database aldo owner aldo"
+            export ALDO_PROBA_BAZA=postgres://aldo:proba@127.0.0.1/aldo
+          fi
+          node proba.ts /Applications/Aldo.app/Contents/MacOS/Aldo slike
+      - name: Proba na Linuxu
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y ./instalacije/Aldo-Linux.deb
+          sudo systemctl start postgresql
+          sudo -u postgres psql -c "create role aldo login password 'proba'" -c "create database aldo owner aldo"
+          ALDO_PROBA_BAZA=postgres://aldo:proba@127.0.0.1/aldo xvfb-run -a node proba.ts /opt/Aldo/aldo slike
+          APPIMAGE_EXTRACT_AND_RUN=1 xvfb-run -a node proba.ts "$PWD/instalacije/Aldo-Linux.AppImage" slike-appimage
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: always()
+        with:
+          name: slike-${{ matrix.sustav }}
+          path: namizje/slike*
+          retention-days: 7
+      - if: matrix.sustav == 'Mac-Intel'
+        run: rm instalacije/latest-mac.yml
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: Aldo-${{ matrix.sustav }}
+          path: |
+            namizje/instalacije/Aldo-*
+            namizje/instalacije/latest*.yml
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+  izdanje:
+    if: inputs.izdanje && inputs.sustav == 'svi' && github.ref == 'refs/heads/main'
+    needs: izradi
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with: { persist-credentials: false, fetch-depth: 0 }
+      - uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8.0.1
+        with: { pattern: Aldo-*, path: instalacije, merge-multiple: true }
+      - run: ./server/paket.sh instalacije/Aldo-Server.tar.gz
+      - run: |
+          v=$(sed -n 's/^version: //p' instalacije/latest.yml)
+          gh release create "v$v" instalacije/* --draft --target "$GITHUB_SHA" --title "Aldo $v beta" --notes-file namizje/PREUZIMANJE.md
+        env:
+          GH_TOKEN: ${{ github.token }}

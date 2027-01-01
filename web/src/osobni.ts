@@ -1,0 +1,1 @@
+export const OSOBNI = "Moći će otvoriti JOPPD, s OIB-ima, imenima, plaćama i satima bolovanja. Ti podaci tada odlaze modelu, izvan Alda, pa to uključite samo ako za to imate osnovu i ugovor s pružateljem. Obrazac i dalje predajete vi.";

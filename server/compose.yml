@@ -1,0 +1,46 @@
+name: aldo
+services:
+  aldo:
+    build: ..
+    image: aldo
+    restart: unless-stopped
+    stop_grace_period: 30s
+    environment:
+      ALDO_HTTPS: "1"
+      ALDO_URL: https://${ALDO_DOMENA:?Prvo pokrenite postavi.sh}/
+      ALDO_BAZA: ${ALDO_BAZA:-}
+    depends_on:
+      baza: { condition: service_healthy, required: false }
+    volumes: [podaci:/podaci]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+  baza:
+    image: postgres:18-alpine
+    profiles: [postgres]
+    restart: unless-stopped
+    stop_grace_period: 60s
+    environment:
+      POSTGRES_USER: aldo
+      POSTGRES_PASSWORD: ${ALDO_BAZA_LOZINKA:-}
+    volumes: [baza:/var/lib/postgresql]
+    healthcheck: { test: [CMD, pg_isready, -h, 127.0.0.1, -U, aldo], interval: 10s, timeout: 5s, start_period: 60s, start_interval: 1s }
+    security_opt: [no-new-privileges:true]
+  https:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on: [aldo]
+    environment:
+      ALDO_DOMENA: ${ALDO_DOMENA}
+      ALDO_CERTIFIKAT: ${ALDO_CERTIFIKAT:-}
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - https:/data
+volumes:
+  podaci:
+    name: aldo-podaci
+    external: true
+  baza:
+    name: aldo-baza
+    external: true
+  https:

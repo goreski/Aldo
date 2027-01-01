@@ -1,0 +1,1197 @@
+0 Upisani neuplaćeni kapital i dugotrajna imovina
+00 Upisani neuplaćeni kapital
+000 Neuplaćeni ulozi u temeljni kapital
+0000 Neuplaćeni ulozi članova d.o.o.
+0001 Neuplaćene upisane dionice
+0002 Neuplaćeni ulozi komanditora i tajnih članova
+0009 Ostali upisani neuplaćeni kapital
+01 Nematerijalna imovina
+010 Razvoj
+0100 Razvoj proizvoda i usluga
+0101 Razvoj vlastitog softvera
+0109 Ostali kapitalizirani troškovi razvoja
+011 Koncesije, patenti, licencije i marke
+0110 Koncesije
+0111 Patenti
+0112 Licencije
+0113 Robne i uslužne marke
+0114 Franšize
+012 Softver i ostala prava
+0120 Kupljeni softver
+0121 Mrežne stranice i mrežne trgovine
+0122 Autorska i srodna prava
+0123 Prava uporabe tuđe imovine
+0124 Ulaganja u tuđe nekretnine i opremu
+0129 Ostala dugoročna prava
+013 Goodwill
+0130 Goodwill iz stjecanja poslovanja
+014 Ostala nematerijalna imovina
+0140 Kriptoimovina koja se drži dugoročno
+0141 Baze podataka i zbirke
+0149 Druga nematerijalna imovina
+015 Predujmovi za nematerijalnu imovinu
+0150 Predujmovi domaćim dobavljačima nematerijalne imovine
+0151 Predujmovi inozemnim dobavljačima nematerijalne imovine
+016 Nematerijalna imovina u pripremi
+0160 Softver u izradi
+0161 Razvoj u tijeku
+0169 Ostala nematerijalna imovina u pripremi
+018 Umanjenje vrijednosti nematerijalne imovine
+0180 Umanjenje vrijednosti razvoja @aktiva:B.I.1
+0181 Umanjenje vrijednosti koncesija, licencija, softvera i prava @aktiva:B.I.2
+0183 Umanjenje vrijednosti goodwilla @aktiva:B.I.3
+0184 Umanjenje vrijednosti ostale nematerijalne imovine
+019 Ispravak vrijednosti nematerijalne imovine
+0190 Ispravak vrijednosti razvoja @aktiva:B.I.1
+0191 Ispravak vrijednosti koncesija, patenata, licencija i marki @aktiva:B.I.2
+0192 Ispravak vrijednosti softvera i ostalih prava @aktiva:B.I.2
+0193 Ispravak vrijednosti goodwilla @aktiva:B.I.3
+0194 Ispravak vrijednosti ostale nematerijalne imovine
+02 Zemljišta i građevinski objekti
+020 Zemljišta
+0200 Građevinska zemljišta
+0201 Poljoprivredna zemljišta
+0202 Šume i šumska zemljišta
+0203 Zemljišta ispod građevina
+0209 Ostala zemljišta
+021 Prava na zemljištu
+0210 Pravo građenja
+0211 Pravo služnosti
+0212 Uređenje zemljišta
+023 Građevinski objekti
+0230 Poslovne zgrade i uredi
+0231 Proizvodne hale i radionice
+0232 Skladišta
+0233 Prodavaonice
+0234 Ugostiteljski i turistički objekti
+0235 Garaže i parkirališta
+0236 Ceste, ograde i ostala infrastruktura
+0237 Montažni i privremeni objekti
+0239 Ostali građevinski objekti
+024 Stambeni objekti
+0240 Stanovi za zaposlenike
+0241 Ostali stambeni objekti
+026 Predujmovi za nekretnine
+0260 Predujmovi za kupnju zemljišta
+0261 Predujmovi za kupnju i gradnju objekata
+027 Nekretnine u pripremi
+0270 Objekti u gradnji
+0271 Rekonstrukcije i dogradnje u tijeku
+0272 Zemljišta u pripremi
+028 Umanjenje vrijednosti nekretnina
+0280 Umanjenje vrijednosti zemljišta @aktiva:B.II.1
+0281 Umanjenje vrijednosti građevinskih objekata
+029 Ispravak vrijednosti nekretnina
+0290 Ispravak vrijednosti prava i uređenja zemljišta @aktiva:B.II.1
+0291 Ispravak vrijednosti poslovnih i proizvodnih objekata
+0292 Ispravak vrijednosti stambenih objekata
+0299 Ispravak vrijednosti ostalih građevinskih objekata
+03 Oprema, alati i vozila
+030 Postrojenja i strojevi
+0300 Proizvodni strojevi i linije
+0301 Energetska postrojenja
+0302 Solarne elektrane
+0303 Građevinski strojevi
+0304 Ugostiteljska i kuhinjska oprema
+0309 Ostala postrojenja i strojevi
+031 Uredska, računalna i ostala oprema
+0310 Računala i računalna oprema
+0311 Telefoni i komunikacijska oprema
+0312 Poslužitelji i mrežna oprema
+0313 Uredski namještaj
+0314 Oprema prodavaonica i skladišta
+0315 Klimatizacija i grijanje
+0316 Mjerni i laboratorijski uređaji
+0317 Medicinska oprema
+0318 Zaštitna i nadzorna oprema
+0319 Ostala oprema
+032 Alati, inventar i vozila
+0320 Osobna vozila
+0321 Teretna i dostavna vozila
+0322 Autobusi i radna vozila
+0323 Plovila i zrakoplovi
+0324 Bicikli i romobili
+0325 Alati
+0326 Pogonski inventar
+0329 Ostala prijevozna sredstva
+033 Poljoprivredna mehanizacija
+0330 Traktori i samohodni strojevi
+0331 Priključni strojevi
+035 Ostala materijalna imovina
+0350 Umjetnine i knjige
+0351 Višekratna ambalaža
+0359 Druga materijalna imovina
+036 Predujmovi za opremu i vozila
+0360 Predujmovi za postrojenja i opremu
+0361 Predujmovi za vozila
+037 Oprema u pripremi
+0370 Postrojenja i oprema u pripremi
+0371 Vozila u pripremi
+038 Umanjenje vrijednosti opreme i vozila
+0380 Umanjenje vrijednosti postrojenja i opreme
+0381 Umanjenje vrijednosti alata i vozila @aktiva:B.II.4
+0382 Umanjenje vrijednosti ostale materijalne imovine @aktiva:B.II.8
+039 Ispravak vrijednosti opreme i vozila
+0390 Ispravak vrijednosti postrojenja i strojeva
+0391 Ispravak vrijednosti računalne i uredske opreme
+0392 Ispravak vrijednosti alata, inventara i vozila @aktiva:B.II.4
+0393 Ispravak vrijednosti poljoprivredne mehanizacije @aktiva:B.II.4
+0394 Ispravak vrijednosti ostale materijalne imovine @aktiva:B.II.8
+0399 Ispravak vrijednosti ostale opreme
+04 Biološka imovina
+040 Višegodišnji nasadi
+0400 Voćnjaci
+0401 Vinogradi
+0402 Maslinici
+0409 Ostali višegodišnji nasadi
+041 Osnovno stado
+0410 Goveda
+0411 Svinje, ovce i koze
+0419 Ostale životinje osnovnog stada
+046 Predujmovi za biološku imovinu
+0460 Predujmovi za nasade i stado @aktiva:B.II.6
+047 Biološka imovina u pripremi
+0470 Nasadi u podizanju @aktiva:B.II.7
+0471 Životinje u uzgoju za osnovno stado @aktiva:B.II.7
+048 Umanjenje vrijednosti biološke imovine
+0480 Umanjenje vrijednosti nasada i osnovnog stada
+049 Ispravak vrijednosti biološke imovine
+0490 Ispravak vrijednosti nasada
+0491 Ispravak vrijednosti osnovnog stada
+05 Ulaganja u nekretnine
+050 Nekretnine za najam i porast vrijednosti
+0500 Zemljišta kao ulaganje
+0501 Zgrade i poslovni prostori za najam
+0502 Stanovi za najam
+057 Ulaganja u nekretnine u pripremi
+0570 Nekretnine za najam u gradnji
+059 Ispravak vrijednosti ulaganja u nekretnine
+0590 Ispravak vrijednosti nekretnina za najam
+0591 Umanjenje vrijednosti nekretnina za najam
+06 Dugotrajna financijska imovina
+060 Udjeli i dionice u grupi
+0600 Udjeli u ovisnim društvima u zemlji
+0601 Udjeli u ovisnim društvima u inozemstvu
+0602 Dionice društava unutar grupe
+0609 Umanjenje vrijednosti udjela u grupi
+061 Ostali vrijednosni papiri grupe
+0610 Obveznice društava unutar grupe
+0611 Drugi vrijednosni papiri društava unutar grupe
+062 Udjeli u društvima sa sudjelujućim interesom
+0620 Udjeli u pridruženim društvima
+0621 Udjeli u zajedničkim pothvatima
+0629 Umanjenje vrijednosti udjela u pridruženim društvima
+063 Dugoročni zajmovi grupi @aktiva:B.III.3
+0630 Dugoročni zajmovi matici i ovisnim društvima
+0631 Dugoročni depoziti kod društava unutar grupe
+0639 Umanjenje vrijednosti zajmova grupi
+064 Dugoročna ulaganja kod sudjelujućeg interesa
+0640 Vrijednosni papiri pridruženih društava @aktiva:B.III.5
+0641 Dugoročni zajmovi pridruženim društvima @aktiva:B.III.6
+0642 Dugoročni depoziti kod pridruženih društava @aktiva:B.III.6
+065 Dugoročni vrijednosni papiri @aktiva:B.III.7
+0650 Dionice ostalih društava
+0651 Državne obveznice
+0652 Korporativne obveznice
+0653 Udjeli u investicijskim fondovima
+0659 Umanjenje vrijednosti dugoročnih vrijednosnih papira
+066 Dugoročni zajmovi i depoziti @aktiva:B.III.8
+0660 Dugoročni zajmovi poduzetnicima
+0661 Dugoročni zajmovi zaposlenicima
+0662 Dugoročni zajmovi članovima društva
+0663 Dugoročni depoziti u bankama
+0664 Dugoročne jamčevine
+0669 Umanjenje vrijednosti dugoročnih zajmova i depozita
+067 Ulaganja po metodi udjela @aktiva:B.III.9
+0670 Ostala ulaganja po metodi udjela
+068 Ostala dugotrajna financijska imovina
+0680 Udjeli u ostalim društvima do 20 posto
+0681 Police životnog osiguranja
+0689 Druga dugotrajna financijska imovina
+07 Dugotrajna potraživanja
+070 Dugotrajna potraživanja od grupe @aktiva:B.IV.1
+0700 Dugotrajna potraživanja od društava unutar grupe
+071 Dugotrajna potraživanja kod sudjelujućeg interesa @aktiva:B.IV.2
+0710 Dugotrajna potraživanja od pridruženih društava
+072 Dugotrajna potraživanja od kupaca @aktiva:B.IV.3
+0720 Prodaja na obročnu otplatu
+0721 Prodaja na robni kredit
+0729 Umanjenje vrijednosti dugotrajnih potraživanja od kupaca
+073 Ostala dugotrajna potraživanja
+0730 Dugotrajna potraživanja iz financijskog najma
+0731 Dugotrajna potraživanja iz sporova
+0739 Druga dugotrajna potraživanja
+08 Odgođena porezna imovina
+080 Odgođena porezna imovina
+0800 Odgođeni porez iz privremenih razlika
+0801 Odgođeni porez iz prenesenih poreznih gubitaka
+1 Novac, kratkotrajna financijska imovina i potraživanja
+10 Novac u bankama i blagajnama
+100 Računi u bankama
+1000 Transakcijski račun
+1001 Drugi transakcijski račun
+1002 Račun za plaće
+1003 Račun za posebne namjene
+1004 Račun za projekte i potpore
+1009 Prijelazni račun novca
+101 Devizni računi
+1010 Devizni račun u zemlji
+1011 Račun u inozemstvu
+102 Blagajna
+1020 Glavna blagajna
+1021 Blagajna prodajnog mjesta
+1022 Devizna blagajna
+1023 Porto blagajna
+1024 Novac na putu
+103 Kartični i elektronički naplatni računi
+1030 Platni servisi i elektronički novac
+1031 Prepaid kartice
+104 Akreditivi i izdvojena sredstva
+1040 Otvoreni akreditivi
+1041 Izdvojeni novac za jamstva
+105 Novčani ekvivalenti
+1050 Depoziti po viđenju
+1051 Novčani fondovi
+11 Kratkotrajna financijska imovina
+110 Kratkotrajni udjeli u grupi @aktiva:C.III.1
+1100 Udjeli u grupi namijenjeni prodaji
+111 Kratkotrajni vrijednosni papiri grupe @aktiva:C.III.2
+1110 Vrijednosni papiri društava unutar grupe
+112 Kratkoročni zajmovi grupi @aktiva:C.III.3
+1120 Kratkoročni zajmovi društvima unutar grupe
+1121 Dospijeće dugoročnih zajmova grupi
+1129 Umanjenje vrijednosti kratkoročnih zajmova grupi
+113 Kratkotrajna ulaganja kod sudjelujućeg interesa
+1130 Kratkotrajni udjeli u pridruženim društvima @aktiva:C.III.4
+1131 Kratkotrajni vrijednosni papiri pridruženih društava @aktiva:C.III.5
+1132 Kratkoročni zajmovi pridruženim društvima @aktiva:C.III.6
+114 Kratkotrajni vrijednosni papiri @aktiva:C.III.7
+1140 Dionice za trgovanje
+1141 Trezorski i komercijalni zapisi
+1142 Obveznice za trgovanje
+1143 Udjeli u fondovima
+1144 Primljeni čekovi i mjenice
+1149 Umanjenje vrijednosti kratkotrajnih vrijednosnih papira
+115 Kratkoročni zajmovi i depoziti @aktiva:C.III.8
+1150 Kratkoročni zajmovi poduzetnicima
+1151 Kratkoročni zajmovi zaposlenicima
+1152 Pozajmice članovima društva
+1153 Oročeni depoziti do godine dana
+1154 Kratkoročne jamčevine i kaucije
+1155 Dospijeće dugoročnih zajmova
+1159 Umanjenje vrijednosti kratkoročnih zajmova i depozita
+116 Ostala kratkotrajna financijska imovina
+1160 Izvedeni financijski instrumenti
+1161 Kriptoimovina za trgovanje
+1162 Otkupljena potraživanja
+1169 Druga kratkotrajna financijska imovina
+12 Potraživanja od kupaca
+120 Kupci u zemlji
+1200 Kupci za robu i proizvode
+1201 Kupci u zemlji
+1202 Kupci građani
+1203 Kupci u komisiji i konsignaciji
+1204 Kupci za prodanu imovinu i otpad
+1205 Potraživanja za naplatu karticama
+1206 Potraživanja za isporuke bez izdanog računa
+1207 Otkupni i dostavni nalozi
+1209 Ostali kupci u zemlji
+121 Kupci u inozemstvu
+1210 Kupci iz Europske unije
+1211 Kupci izvan Europske unije
+1219 Ostali kupci u inozemstvu
+122 Kupci unutar grupe @aktiva:C.II.1=pasiva:D.7
+1220 Kupci unutar grupe u zemlji
+1221 Kupci unutar grupe u inozemstvu
+1222 Ostala potraživanja od društava unutar grupe
+123 Kupci sa sudjelujućim interesom @aktiva:C.II.2=pasiva:D.7
+1230 Potraživanja od pridruženih društava
+1231 Potraživanja od zajedničkih pothvata
+127 Sporna potraživanja od kupaca
+1270 Utužena potraživanja
+1271 Potraživanja od kupaca u stečaju i predstečaju
+129 Umanjenje vrijednosti potraživanja od kupaca
+1290 Umanjenje vrijednosti kupaca u zemlji
+1291 Umanjenje vrijednosti kupaca u inozemstvu
+1292 Umanjenje vrijednosti potraživanja od grupe @aktiva:C.II.1
+13 Potraživanja od zaposlenika i članova društva
+130 Potraživanja od zaposlenika
+1300 Predujmovi za službeni put
+1301 Predujmovi za nabavu
+1302 Akontacije plaće
+1303 Manjkovi na teret zaposlenika
+1304 Potraživanja za naknadu štete od zaposlenika
+1309 Ostala potraživanja od zaposlenika
+131 Potraživanja od članova društva i uprave
+1310 Potraživanja od članova društva
+1311 Potraživanja od uprave i nadzornog odbora
+1312 Predujam dobiti članovima društva
+1313 Privatni troškovi članova društva
+139 Umanjenje vrijednosti potraživanja od zaposlenika i članova
+1390 Umanjenje vrijednosti potraživanja od zaposlenika
+1391 Umanjenje vrijednosti potraživanja od članova društva
+14 Potraživanja za poreze
+140 Pretporez
+1400 Pretporez zajednički
+1401 Pretporez 25 posto
+1402 Pretporez 13 posto
+1403 Pretporez 5 posto
+1404 Pretporez pri uvozu
+1405 Pretporez uz prijenos porezne obveze i stjecanje iz EU-a
+1406 Pretporez koji čeka plaćanje računa
+1407 Pretporez iz predujmova
+1408 Ispravak pretporeza
+1409 Pretporez za iduće razdoblje
+141 Povrat PDV-a
+1410 PDV za povrat ili prijenos u iduće razdoblje
+1411 PDV za povrat iz drugih država
+142 Porez na dobit
+1420 Plaćeni predujmovi poreza na dobit
+1421 Više plaćeni porez na dobit
+1422 Porez po odbitku plaćen u inozemstvu
+143 Porez i doprinosi iz plaća i drugih primitaka
+1430 Više plaćeni porez na dohodak
+1431 Više plaćeni doprinosi
+144 Carina i trošarine
+1440 Potraživanja za povrat carine
+1441 Potraživanja za povrat trošarina
+149 Ostali porezi i javna davanja
+1490 Više plaćene naknade i članarine
+1499 Potraživanja za ostale poreze
+15 Potraživanja od države i ustanova
+150 Naknade plaće na teret države
+1500 Bolovanja na teret HZZO-a
+1501 Ostale naknade plaće na teret države
+151 Potpore i poticaji
+1510 Potraživanja za potpore iz državnog proračuna
+1511 Potraživanja za potpore iz fondova EU-a
+1512 Potraživanja za potpore HZZ-a
+1513 Potraživanja za potpore županija, gradova i općina
+1514 Poticaji u poljoprivredi
+159 Ostala potraživanja od ustanova
+1590 Druga potraživanja od države i ustanova
+16 Predujmovi i jamčevine
+160 Predujmovi za usluge
+1600 Predujmovi za usluge u zemlji
+1601 Predujmovi za usluge iz inozemstva
+161 Dane jamčevine
+1610 Jamčevine za ponude i natječaje
+1611 Jamčevine za najam
+17 Ostala potraživanja
+170 Kamate, štete i ustupljena potraživanja
+1700 Potraživanja za ugovorne kamate
+1701 Potraživanja za zatezne kamate
+1702 Potraživanja od osiguranja za štete
+1703 Potraživanja iz cesije, asignacije i preuzimanja duga
+1704 Potraživanja za dividende i udio u dobiti
+1705 Potraživanja za plaćeno u tuđe ime
+1706 Potraživanja iz prodaje udjela i dionica
+1709 Druga potraživanja
+18 Umanjenje vrijednosti ostalih potraživanja
+180 Umanjenje vrijednosti ostalih potraživanja
+1800 Umanjenje vrijednosti danih predujmova
+1801 Umanjenje vrijednosti ostalih potraživanja
+19 Plaćeni troškovi budućeg razdoblja i obračunati prihodi
+190 Unaprijed plaćeni troškovi
+1900 Unaprijed plaćeni najam
+1901 Unaprijed plaćeno osiguranje
+1902 Unaprijed plaćene pretplate i licencije
+1903 Unaprijed plaćene kamate i naknade
+1904 Unaprijed plaćeno oglašavanje
+1909 Ostali unaprijed plaćeni troškovi
+191 Obračunati prihodi
+1910 Obračunati prihodi bez izdanog računa
+1911 Obračunati prihodi od kamata
+1912 Obračunati prihodi po ugovorima o izgradnji
+2 Obveze, rezerviranja i odgođeni prihodi
+20 Kratkoročne obveze prema grupi i vlasnicima
+200 Obveze prema grupi
+2000 Dobavljači unutar grupe
+2001 Ostale obveze prema društvima unutar grupe
+201 Zajmovi od grupe @pasiva:D.2
+2010 Kratkoročni zajmovi od društava unutar grupe
+2011 Dospijeće dugoročnih zajmova od grupe
+202 Obveze kod sudjelujućeg interesa @pasiva:D.3
+2020 Dobavljači s kojima postoji sudjelujući interes
+203 Zajmovi kod sudjelujućeg interesa @pasiva:D.4
+2030 Kratkoročni zajmovi od pridruženih društava
+204 Obveze za udio u rezultatu @pasiva:D.12
+2040 Obveze za isplatu dobiti članovima društva
+2041 Obveze za dividende
+21 Kratkoročne financijske obveze
+210 Zajmovi, depoziti i jamčevine
+2100 Zajmovi od poduzetnika
+2101 Pozajmice članova društva
+2102 Zajmovi od ostalih fizičkih osoba
+2103 Primljene jamčevine i kaucije
+2104 Dospijeće dugoročnih zajmova
+211 Krediti banaka @pasiva:D.6
+2110 Kratkoročni krediti banaka u zemlji
+2111 Kratkoročni krediti inozemnih banaka
+2112 Dopušteno prekoračenje po računu
+2113 Dospijeće dugoročnih kredita
+2114 Poslovne kreditne kartice
+212 Najam i faktoring @pasiva:D.6
+2120 Dospijeće obveza po financijskom najmu
+2121 Obveze prema društvima za faktoring
+213 Vrijednosni papiri @pasiva:D.9
+2130 Izdane mjenice
+2131 Izdani komercijalni zapisi
+2132 Dospijeće izdanih obveznica
+22 Obveze prema dobavljačima
+220 Dobavljači u zemlji
+2200 Dobavljači u zemlji
+2201 Dobavljači za dugotrajnu imovinu
+2202 Dobavljači obrtnici i slobodna zanimanja
+2203 Dobavljači komitenti
+2209 Ostali dobavljači u zemlji
+221 Dobavljači u inozemstvu
+2210 Dobavljači iz Europske unije
+2211 Dobavljači izvan Europske unije
+222 Primljeno bez računa
+2220 Obveze za robu i materijal bez računa
+2221 Obveze za usluge bez računa
+223 Primljeni predujmovi @pasiva:D.7
+2230 Predujmovi kupaca u zemlji
+2231 Predujmovi kupaca iz inozemstva
+2232 Poklon bonovi i vrijednosni kuponi
+224 Dobavljači fizičke osobe
+2240 Otkup od građana
+2241 Obveze prema poljoprivrednicima
+23 Obveze prema zaposlenicima i ostale obveze
+230 Plaće i naknade plaća
+2300 Obveze za neto plaće
+2301 Obveze za naknade plaća
+2302 Obveze za bolovanja na teret HZZO-a
+2303 Obveze za plaće članova uprave
+231 Obustave iz plaća
+2310 Obustave iz plaća
+2311 Ovrhe na plaći
+2312 Sindikalne članarine
+232 Neoporezivi primici zaposlenika
+2320 Obveze za prijevoz na posao
+2321 Obveze za putne naloge
+2322 Obveze za prehranu i smještaj
+2323 Obveze za nagrade, regres i božićnicu
+2324 Obveze za otpremnine i potpore
+2329 Ostale obveze prema zaposlenicima
+233 Drugi dohodak i vanjski suradnici @pasiva:D.14
+2330 Obveze po ugovoru o djelu
+2331 Obveze za autorske naknade
+2332 Obveze prema studentima i učenicima
+2333 Obveze prema umirovljenicima i dopunskom radu
+2334 Obveze za naknade nadzornom odboru
+2335 Obveze za najamnine fizičkim osobama
+235 Kamate, štete i ustupljene obveze @pasiva:D.14
+2350 Obveze za ugovorne kamate
+2351 Obveze za zatezne kamate
+2352 Obveze za naknadu štete
+2353 Obveze iz cesije, asignacije i preuzimanja duga
+2354 Obveze za premije osiguranja
+2355 Obveze za naplaćeno u tuđe ime
+2356 Obveze za kupnju udjela i dionica
+2359 Druge kratkoročne obveze
+236 Obveze po imovini za prodaju @pasiva:D.13
+2360 Obveze povezane s imovinom namijenjenom prodaji
+24 Obveze za poreze, doprinose i druga davanja
+240 Obveze za PDV
+2400 PDV zajednički
+2401 PDV 25 posto
+2402 PDV 13 posto
+2403 PDV 5 posto
+2404 PDV iz primljenih predujmova
+2405 PDV uz prijenos porezne obveze i stjecanje iz EU-a
+2406 PDV koji čeka naplatu računa
+2407 PDV na osobnu uporabu i manjkove
+2408 Ispravak obveze za PDV
+2409 PDV u sustavu OSS
+241 PDV za uplatu
+2410 Obveza za uplatu PDV-a
+2411 PDV pri uvozu
+242 Porez na dohodak
+2420 Porez na dohodak iz plaća
+2421 Porez na dohodak iz drugog dohotka
+2422 Porez na dohodak od kapitala
+2423 Porez na dohodak od najma i imovinskih prava
+2424 Porez na primitke iznad neoporezivog iznosa
+243 Doprinosi
+2430 Mirovinsko osiguranje, I. stup
+2431 Mirovinsko osiguranje, II. stup
+2432 Zdravstveno osiguranje na plaću
+2433 Doprinosi iz drugog dohotka
+2434 Doprinosi na drugi dohodak
+2435 Doprinosi za staž s povećanim trajanjem
+2436 Doprinosi za poduzetničku plaću
+2437 Naknada za zapošljavanje osoba s invaliditetom
+244 Porez na dobit
+2440 Obveza za porez na dobit
+2441 Obveza za predujam poreza na dobit
+2442 Porez po odbitku
+2443 Obveza za porez na prekomjernu profitnu maržu
+245 Carina, trošarine i posebni porezi
+2450 Carina i uvozna davanja
+2451 Trošarine
+2452 Posebni porezi
+246 Lokalni porezi i naknade
+2460 Porez na potrošnju
+2461 Porez na nekretnine
+2462 Porez na korištenje javnih površina
+2463 Komunalna i vodna naknada
+2464 Porez na promet nekretnina
+2465 Porez na cestovna motorna vozila
+247 Članarine i ostala javna davanja
+2470 Članarina turističkoj zajednici
+2471 Članarina komori
+2472 Naknada za šume
+2473 Spomenička renta
+2474 Naknade za ambalažu i zaštitu okoliša
+2475 Turistička pristojba
+2479 Ostali porezi i javna davanja
+25 Dugoročne obveze
+250 Dugoročne obveze prema grupi @pasiva:C.1
+2500 Dugoročne obveze prema društvima unutar grupe
+251 Dugoročni zajmovi od grupe @pasiva:C.2
+2510 Dugoročni zajmovi od društava unutar grupe
+252 Dugoročne obveze kod sudjelujućeg interesa
+2520 Dugoročne obveze prema pridruženim društvima @pasiva:C.3
+2521 Dugoročni zajmovi od pridruženih društava @pasiva:C.4
+253 Dugoročni zajmovi i depoziti @pasiva:C.5
+2530 Dugoročni zajmovi od poduzetnika
+2531 Dugoročne pozajmice članova društva
+2532 Primljene dugoročne jamčevine
+254 Dugoročni krediti i financijski najam @pasiva:C.6
+2540 Dugoročni krediti banaka u zemlji
+2541 Dugoročni krediti inozemnih banaka
+2542 Krediti razvojne banke
+2543 Financijski najam vozila
+2544 Financijski najam opreme i nekretnina
+255 Dugoročni predujmovi @pasiva:C.7
+2550 Dugoročni predujmovi kupaca
+256 Dugoročne obveze prema dobavljačima @pasiva:C.8
+2560 Dobavljači s dospijećem duljim od godine dana
+257 Dugoročni vrijednosni papiri @pasiva:C.9
+2570 Izdane obveznice
+2571 Izdane dugoročne mjenice
+259 Ostale dugoročne obveze
+2590 Dugoročne obveze prema državi
+2591 Dugoročne obveze iz nagodbi i predstečaja
+2599 Druge dugoročne obveze
+26 Odgođena porezna obveza
+260 Odgođena porezna obveza
+2600 Odgođeni porez iz revalorizacije
+2601 Odgođeni porez iz privremenih razlika
+28 Rezerviranja
+280 Rezerviranja za zaposlenike @pasiva:B.1
+2800 Rezerviranja za otpremnine i mirovine
+2801 Rezerviranja za jubilarne nagrade
+2802 Rezerviranja za neiskorištene godišnje odmore
+281 Rezerviranja za poreze @pasiva:B.2
+2810 Rezerviranja za porezne obveze
+282 Rezerviranja za sporove @pasiva:B.3
+2820 Rezerviranja za započete sudske sporove
+283 Rezerviranja za prirodna bogatstva @pasiva:B.4
+2830 Rezerviranja za obnovu prirodnih bogatstava
+284 Rezerviranja za jamstva @pasiva:B.5
+2840 Rezerviranja za popravke u jamstvenom roku
+285 Druga rezerviranja
+2850 Rezerviranja za restrukturiranje
+2851 Rezerviranja za štetne ugovore
+2859 Ostala rezerviranja
+29 Obračunati troškovi i prihod budućeg razdoblja
+290 Obračunati troškovi
+2900 Obračunati troškovi bez primljenog računa
+2901 Obračunate kamate
+2902 Obračunate plaće i primici
+291 Prihod budućeg razdoblja
+2910 Unaprijed naplaćeni najam
+2911 Unaprijed naplaćene pretplate i održavanje
+2912 Odgođeni prihod od ostalih usluga
+2913 Odgođeni prihod iz programa vjernosti
+292 Odgođeni prihod od potpora
+2920 Potpore za dugotrajnu imovinu
+2921 Potpore za troškove
+3 Zalihe materijala, dijelova i sitnog inventara
+30 Obračun nabave materijala
+300 Obračun nabave materijala
+3000 Kupovna cijena materijala
+3001 Prijevoz i ostali ovisni troškovi nabave
+3002 Carina i uvozna davanja na materijal
+3009 Prijenos nabave na zalihu
+31 Sirovine i materijal
+310 Sirovine i materijal na skladištu
+3100 Sirovine
+3101 Osnovni materijal
+3102 Pomoćni materijal
+3103 Gorivo i mazivo
+3104 Uredski materijal na zalihi
+3105 Namirnice i pića za pripremu
+3106 Materijal na doradi kod drugih
+3107 Materijal na putu
+319 Razlike i umanjenje vrijednosti materijala
+3190 Odstupanje od planske cijene materijala
+3191 Umanjenje vrijednosti materijala
+32 Rezervni dijelovi
+320 Rezervni dijelovi na skladištu
+3200 Rezervni dijelovi za opremu
+3201 Rezervni dijelovi za vozila
+3209 Umanjenje vrijednosti rezervnih dijelova
+35 Sitni inventar, ambalaža i gume na zalihi
+350 Sitni inventar i ambalaža na skladištu
+3500 Sitni inventar na zalihi
+3501 Ambalaža na zalihi
+3502 Autogume na zalihi
+3503 Radna odjeća i obuća na zalihi
+3509 Umanjenje vrijednosti sitnog inventara
+36 Sitni inventar, ambalaža i gume u uporabi
+360 Sitni inventar i ambalaža u uporabi
+3600 Sitni inventar u uporabi
+3601 Ambalaža u uporabi
+3602 Autogume u uporabi
+369 Otpis sitnog inventara u uporabi
+3690 Otpis sitnog inventara
+3691 Otpis ambalaže
+3692 Otpis autoguma
+37 Predujmovi za materijal i inventar
+370 Predujmovi za materijal i inventar
+3700 Predujmovi domaćim dobavljačima materijala
+3701 Predujmovi inozemnim dobavljačima materijala
+3709 Umanjenje vrijednosti predujmova za materijal
+4 Troškovi po vrstama
+40 Materijal, energija i sitni inventar
+400 Sirovine i materijal
+4000 Utrošene sirovine i osnovni materijal
+4001 Pomoćni materijal
+4002 Materijal za čišćenje i higijenu
+4003 Materijal za održavanje
+4004 Ambalaža
+4005 Namirnice i pića za pripremu
+401 Uredski i ostali materijal
+4010 Uredski materijal
+4011 Toneri i računalni potrošni materijal
+4012 Stručna literatura i tisak
+4013 Radna odjeća i zaštitna oprema
+4019 Ostali potrošni materijal
+402 Energija i gorivo
+4020 Električna energija
+4021 Plin
+4022 Toplinska energija i ogrjev
+4023 Gorivo za osobna vozila
+4024 Gorivo za teretna i radna vozila
+4025 Punjenje električnih vozila
+403 Rezervni dijelovi
+4030 Rezervni dijelovi za opremu
+4031 Rezervni dijelovi za vozila
+404 Sitni inventar, ambalaža i gume
+4040 Otpis sitnog inventara
+4041 Otpis višekratne ambalaže
+4042 Otpis autoguma
+409 Manjkovi materijala
+4090 Dopušteni kalo, rastep, kvar i lom materijala
+41 Vanjske usluge
+410 Telekomunikacije, pošta i prijevoz
+4100 Internet i telefon
+4101 Pošta i dostava
+4102 Prijevoz robe
+4103 Prijevoz osoba i taksi
+4104 Cestarine i parkiranje
+411 Proizvodne i suradničke usluge
+4110 Usluge podizvođača
+4111 Usluge dorade i izrade
+4112 Usluge agencija za zapošljavanje
+4113 Studentski servis
+4114 Dizajn, izrada sadržaja i fotografija
+412 Najam
+4120 Najam poslovnog prostora
+4121 Najam opreme
+4122 Operativni najam vozila
+4123 Kratkotrajni najam vozila
+4124 Najam od fizičkih osoba
+413 Održavanje i zaštita
+4130 Održavanje prostora
+4131 Održavanje opreme
+4132 Servis i održavanje osobnih vozila
+4133 Servis i održavanje teretnih vozila
+4134 Čišćenje
+4135 Zaštita na radu i zaštita od požara
+4136 Čuvanje imovine i nadzor
+414 Računalne i mrežne usluge
+4140 Pretplate na softver i usluge u oblaku
+4141 Održavanje softvera
+4142 Domene i smještaj mrežnih stranica
+4143 Naknade mrežnih platformi
+415 Oglašavanje i sajmovi
+4150 Oglašavanje na internetu
+4151 Oglašavanje u ostalim medijima
+4152 Sajmovi i izložbe
+4153 Tisak i promidžbeni materijal
+4154 Sponzorstva
+4155 Sponzorstva za općekorisne svrhe koja umanjuju poreznu osnovicu
+416 Stručne usluge
+4160 Računovodstvo
+4161 Revizija i procjene
+4162 Odvjetnici i javni bilježnici
+4163 Poslovno i porezno savjetovanje
+4164 Prijevodi i lektura
+4165 Istraživanje i razvoj po narudžbi
+4166 Zdravstveni pregledi zaposlenika
+417 Komunalne usluge
+4170 Voda i odvodnja
+4171 Odvoz otpada
+4172 Zajednička pričuva zgrade
+418 Posredovanje i provizije
+4180 Posredničke i agentske provizije
+4181 Provizije turističkih agencija i portala
+419 Ostale vanjske usluge
+4190 Registracija i tehnički pregled vozila
+4191 Kopiranje i ispis
+4199 Ostale usluge
+42 Troškovi osoblja
+420 Plaće
+4200 Bruto plaće
+4201 Bruto plaće članova uprave
+4202 Naknade plaće na teret poslodavca
+4203 Prekovremeni rad i dodaci
+4204 Bonusi i stimulacije
+4205 Plaća u naravi
+421 Porezi iz plaća kad se vode odvojeno
+4210 Porez na dohodak iz plaća
+422 Doprinosi iz plaća kad se vode odvojeno
+4220 Doprinosi za mirovinsko iz plaća
+423 Doprinosi na plaće
+4230 Zdravstveno osiguranje na plaću
+4231 Doprinos za staž s povećanim trajanjem
+43 Amortizacija
+430 Amortizacija nematerijalne imovine
+4300 Amortizacija razvoja
+4301 Amortizacija softvera, licencija i prava
+4302 Amortizacija ulaganja u tuđu imovinu
+4303 Amortizacija goodwilla
+431 Amortizacija materijalne imovine
+4310 Amortizacija građevinskih objekata
+4311 Amortizacija postrojenja i strojeva
+4312 Amortizacija računala i uredske opreme
+4313 Amortizacija osobnih vozila
+4314 Amortizacija teretnih i radnih vozila
+4315 Amortizacija alata i inventara
+4316 Amortizacija biološke imovine
+4317 Amortizacija nekretnina za najam
+4319 Amortizacija ostale materijalne imovine
+432 Amortizacija iznad porezno priznate
+4320 Amortizacija iznad porezno priznate stope
+4321 Amortizacija osobnih vozila iznad porezno priznatog iznosa
+44 Umanjenje vrijednosti imovine
+440 Umanjenje vrijednosti nematerijalne imovine
+4400 Umanjenje vrijednosti nematerijalne imovine
+441 Umanjenje vrijednosti materijalne imovine
+4410 Umanjenje vrijednosti nekretnina, opreme i vozila
+4411 Umanjenje vrijednosti ulaganja u nekretnine
+442 Umanjenje vrijednosti potraživanja
+4420 Umanjenje vrijednosti potraživanja od kupaca
+4421 Umanjenje vrijednosti ostalih potraživanja
+443 Umanjenje vrijednosti zaliha
+4430 Umanjenje vrijednosti materijala i dijelova
+4431 Umanjenje vrijednosti proizvoda i robe
+4432 Umanjenje vrijednosti danih predujmova za zalihe
+45 Troškovi rezerviranja
+450 Rezerviranja za zaposlenike @rdg:II.7.a
+4500 Rezerviranja za otpremnine i mirovine
+4501 Rezerviranja za jubilarne nagrade
+4502 Rezerviranja za neiskorištene godišnje odmore
+451 Rezerviranja za poreze @rdg:II.7.b
+4510 Rezerviranja za porezne obveze
+452 Rezerviranja za sporove @rdg:II.7.c
+4520 Rezerviranja za započete sudske sporove
+453 Rezerviranja za prirodna bogatstva @rdg:II.7.d
+4530 Rezerviranja za obnovu prirodnih bogatstava
+454 Rezerviranja za jamstva @rdg:II.7.e
+4540 Rezerviranja za popravke u jamstvenom roku
+455 Druga rezerviranja
+4550 Rezerviranja za restrukturiranje i štetne ugovore
+4559 Ostala rezerviranja
+46 Ostali troškovi poslovanja
+460 Službena putovanja
+4600 Dnevnice u zemlji
+4601 Dnevnice u inozemstvu
+4602 Noćenje na službenom putu
+4603 Prijevoz na službenom putu
+4604 Uporaba privatnog automobila u službene svrhe
+4605 Terenski dodatak i odvojeni život
+4609 Ostali troškovi službenog puta
+461 Neoporezivi primici zaposlenika
+4610 Prijevoz na posao i s posla
+4611 Prehrana i smještaj zaposlenika
+4612 Regres, božićnica i prigodne nagrade
+4613 Nagrade za radne rezultate
+4614 Darovi djeci i u naravi
+4615 Otpremnine
+4616 Potpore zaposlenicima
+4617 Jubilarne nagrade
+4618 Dobrovoljno zdravstveno i mirovinsko osiguranje
+4619 Ostali neoporezivi primici
+462 Drugi dohodak i vanjski suradnici
+4620 Ugovori o djelu
+4621 Autorske naknade
+4622 Naknade nadzornom odboru
+4623 Nagrade učenicima i studentima na praksi
+4624 Doprinosi na drugi dohodak
+463 Reprezentacija
+4630 Reprezentacija u ugostiteljstvu
+4631 Reprezentacija u darovima
+4632 Reprezentacija u vlastitim proizvodima i robi
+4633 PDV na reprezentaciju koji se ne odbija
+464 Osiguranje
+4640 Osiguranje imovine
+4641 Osiguranje osobnih vozila
+4642 Osiguranje teretnih vozila
+4643 Osiguranje od odgovornosti
+4644 Osiguranje zaposlenika
+465 Usluge banaka i platnog prometa
+4650 Bankovne naknade
+4651 Naknade za kartično plaćanje
+4652 Troškovi jamstava i obrade kredita
+466 Porezi, članarine i javna davanja
+4660 Članarina komori
+4661 Članarina turističkoj zajednici
+4662 Naknada za šume
+4663 Komunalna naknada
+4664 Vodna naknada
+4665 Porez na nekretnine
+4666 Porez na cestovna motorna vozila
+4667 Upravne i sudske pristojbe
+4668 Spomenička renta i zaštita okoliša
+4669 Ostali porezi i javna davanja
+467 Obrazovanje i članstva
+4670 Stručno obrazovanje i seminari
+4671 Članarine strukovnim udrugama
+4672 Pretplate na stručne sadržaje
+468 PDV koji se ne može odbiti
+4680 PDV na osobna vozila koji se ne odbija
+4681 PDV koji se ne odbija zbog oslobođenih isporuka
+4689 Ostali PDV koji se ne odbija
+469 Ostali troškovi
+4690 Porezno nepriznati dio troška osobnih vozila
+4691 Zapošljavanje osoba s invaliditetom, zamjenska naknada
+4692 Oglasi za posao i troškovi natječaja
+4699 Drugi troškovi poslovanja
+47 Financijski rashodi
+470 Kamate prema grupi @rdg:IV.1
+4700 Kamate na zajmove od grupe
+4701 Zatezne i porezno nepriznate kamate prema grupi
+471 Tečajne razlike i ostalo prema grupi @rdg:IV.2
+4710 Negativne tečajne razlike prema grupi
+4711 Ostali financijski rashodi prema grupi
+472 Kamate
+4720 Kamate na kredite banaka
+4721 Kamate na zajmove poduzetnika i članova društva
+4722 Kamate iz financijskog najma
+4723 Zatezne kamate prema dobavljačima
+4724 Zatezne kamate na javna davanja
+4725 Zatezne kamate prema povezanim osobama izvan grupe
+4726 Kamate iznad porezno priznatih
+473 Tečajne razlike @rdg:IV.4
+4730 Negativne tečajne razlike
+474 Nerealizirani gubici @rdg:IV.5
+4740 Pad fer vrijednosti financijske imovine
+475 Umanjenje vrijednosti financijske imovine @rdg:IV.6
+4750 Umanjenje vrijednosti udjela i vrijednosnih papira
+4751 Umanjenje vrijednosti danih zajmova
+476 Ostali financijski rashodi @rdg:IV.7
+4760 Gubici od prodaje udjela i vrijednosnih papira
+4761 Diskont mjenica i faktoring
+4769 Drugi financijski rashodi
+477 Udio u gubitku pridruženih društava @rdg:VII
+4770 Udio u gubitku pridruženih društava
+478 Udio u gubitku zajedničkih pothvata @rdg:VIII
+4780 Udio u gubitku zajedničkih pothvata
+48 Ostali poslovni rashodi
+480 Naknadni popusti i odobrenja
+4800 Naknadno odobreni popusti kupcima
+481 Otpis i prodaja dugotrajne imovine
+4810 Neotpisana vrijednost prodane dugotrajne imovine
+4811 Neotpisana vrijednost rashodovane dugotrajne imovine
+482 Otpis potraživanja
+4820 Otpis nenaplativih potraživanja
+4821 Otpis zastarjelih potraživanja, porezno nepriznat
+483 Manjkovi i štete
+4830 Manjkovi imovine i materijala
+4831 Štete od nepogoda, krađe i nezgoda
+4832 PDV na manjkove iznad dopuštenog
+484 Kazne, penali i naknade štete
+4840 Novčane kazne za prekršaje
+4841 Penali i odstupnine po ugovorima
+4842 Naknade štete drugima
+4843 Troškovi prisilne naplate poreza i javnih davanja
+485 Darovanja
+4850 Darovanja za općekorisne svrhe do 2 posto prihoda
+4851 Darovanja iznad 2 posto prihoda
+4852 Ostala darovanja
+486 Skriveni i privatni izdaci
+4860 Izdaci za privatne potrebe članova društva
+487 Rashodi iz prošlih godina
+4870 Naknadno utvrđeni rashodi prošlih godina
+489 Drugi poslovni rashodi
+4890 Drugi poslovni rashodi
+49 Raspored troškova
+490 Raspored troškova na zalihe i rashode
+4900 Raspored troškova na proizvodnju
+4901 Raspored troškova na rashode razdoblja @rdg:II.8
+5 Mjesta i nositelji troškova
+50 Mjesta troškova
+500 Mjesta troškova
+5000 Uprava i administracija
+5001 Prodaja i marketing
+5002 Nabava i skladište
+5003 Proizvodnja
+51 Nositelji troškova
+510 Nositelji troškova
+5100 Projekti
+5101 Proizvodi i usluge
+59 Prijenos troškova
+590 Prijenos troškova
+5900 Prijenos troškova s mjesta i nositelja
+6 Proizvodnja, proizvodi i roba
+60 Proizvodnja u tijeku
+600 Proizvodnja u tijeku
+6000 Proizvodnja u tijeku
+6001 Nedovršene usluge
+6002 Dorada i kooperacija
+6003 Nedovršeni građevinski projekti
+6009 Umanjenje vrijednosti proizvodnje u tijeku
+601 Poluproizvodi
+6010 Poluproizvodi na skladištu
+62 Biološka imovina u zalihama
+620 Biološka imovina u zalihama
+6200 Stoka u tovu
+6201 Usjevi i jednogodišnji nasadi
+6209 Umanjenje vrijednosti biološke imovine u zalihama
+63 Gotovi proizvodi na skladištu
+630 Gotovi proizvodi
+6300 Gotovi proizvodi na skladištu
+6301 Gotovi proizvodi kod drugih
+6302 Poljoprivredni proizvodi
+6308 Odstupanje od planske cijene proizvoda
+6309 Umanjenje vrijednosti gotovih proizvoda
+64 Gotovi proizvodi u prodavaonici
+640 Gotovi proizvodi u prodavaonici
+6400 Gotovi proizvodi u vlastitoj prodavaonici
+6401 Ukalkulirani PDV u cijeni proizvoda
+6402 Ukalkulirana razlika u cijeni proizvoda
+65 Obračun nabave robe
+650 Obračun nabave robe
+6500 Kupovna cijena robe
+6501 Prijevoz i ostali ovisni troškovi nabave robe
+6502 Carina i uvozna davanja na robu
+6503 Trošarine i posebni porezi na robu
+6509 Prijenos nabave robe na zalihu
+66 Roba
+660 Roba na skladištu
+6600 Roba na skladištu
+6601 Roba u komisiji i konsignaciji
+6602 Roba na putu
+6603 Roba u carinskom skladištu
+6608 Ukalkulirana razlika u cijeni robe na skladištu
+661 Roba u prodavaonici
+6610 Roba u prodavaonici
+6611 Ukalkulirani PDV u cijeni robe
+6612 Ukalkulirana razlika u cijeni robe u prodavaonici
+6613 Roba u mrežnoj prodaji
+669 Umanjenje vrijednosti robe
+6690 Umanjenje vrijednosti robe
+67 Predujmovi za robu
+670 Predujmovi za robu
+6700 Predujmovi domaćim dobavljačima robe
+6701 Predujmovi inozemnim dobavljačima robe
+6709 Umanjenje vrijednosti predujmova za robu
+68 Nekretnine i umjetnine za prodaju
+680 Nekretnine i umjetnine za prodaju
+6800 Nekretnine kupljene za prodaju
+6801 Umjetnine kupljene za prodaju
+6809 Umanjenje vrijednosti nekretnina i umjetnina za prodaju
+69 Dugotrajna imovina namijenjena prodaji
+690 Dugotrajna imovina namijenjena prodaji
+6900 Nekretnine namijenjene prodaji
+6901 Oprema i vozila namijenjeni prodaji
+6902 Nematerijalna i ostala imovina namijenjena prodaji
+6909 Umanjenje vrijednosti imovine namijenjene prodaji
+7 Rashodi prodaje i prihodi
+70 Rashodi prodanih proizvoda i usluga
+700 Rashodi prodanih proizvoda i usluga
+7000 Trošak prodanih proizvoda
+7001 Trošak pruženih usluga
+7002 Manjkovi i otpis proizvoda
+71 Rashodi prodane robe
+710 Rashodi prodane robe
+7100 Nabavna vrijednost prodane robe
+7101 Nabavna vrijednost robe prodane u inozemstvu
+7102 Nabavna vrijednost prodanih nekretnina i umjetnina
+711 Manjkovi i otpis robe
+7110 Dopušteni kalo, rastep, kvar i lom robe
+7111 Manjkovi robe iznad dopuštenog
+7112 Otpis robe
+72 Rashodi uprave i prodaje
+720 Rashodi uprave i prodaje
+7200 Rashodi uprave i administracije
+7201 Rashodi prodaje
+73 Ostali rashodi razdoblja
+730 Ostali rashodi razdoblja
+7300 Ostali rashodi razdoblja
+75 Prihodi od proizvoda i usluga
+750 Prodaja proizvoda i usluga unutar grupe @rdg:I.1
+7500 Prihodi od proizvoda i usluga unutar grupe
+751 Prihodi od usluga
+7510 Prihodi od usluga u zemlji
+7511 Prihodi od usluga u Europskoj uniji
+7512 Prihodi od usluga izvan Europske unije
+7513 Prihodi od građevinskih usluga
+7514 Prihodi od smještaja i ugostiteljstva
+7515 Prihodi od pretplata i licencija
+752 Prihodi od proizvoda
+7520 Prihodi od proizvoda u zemlji
+7521 Prihodi od proizvoda u Europskoj uniji
+7522 Prihodi od proizvoda izvan Europske unije
+753 Prihodi od najma
+7530 Prihodi od najma nekretnina
+7531 Prihodi od najma opreme i vozila
+754 Uporaba vlastitih proizvoda, robe i usluga @rdg:I.3
+7540 Vlastiti proizvodi i usluge za dugotrajnu imovinu
+7541 Vlastiti proizvodi i roba za vlastite potrebe
+76 Prihodi od robe
+760 Prodaja robe unutar grupe @rdg:I.1
+7600 Prihodi od robe unutar grupe
+761 Prihodi od robe
+7610 Prihodi od robe na veliko
+7611 Prihodi od robe na malo
+7612 Prihodi od robe u Europskoj uniji
+7613 Prihodi od robe izvan Europske unije
+7614 Prihodi od mrežne prodaje robe
+762 Prihodi od nekretnina, umjetnina i posredovanja
+7620 Prihodi od nekretnina i umjetnina za prodaju
+7621 Prihodi od provizija i posredovanja
+77 Financijski prihodi
+770 Financijski prihodi iz grupe
+7700 Prihodi od udjela u dobiti društava unutar grupe @rdg:III.1
+7701 Prihodi od dugoročnih zajmova i ulaganja u grupi @rdg:III.3
+7702 Prihodi od ostalih kamata iz grupe @rdg:III.4
+7703 Pozitivne tečajne razlike iz grupe @rdg:III.5
+771 Prihodi od udjela sa sudjelujućim interesom @rdg:III.2
+7710 Prihodi od udjela u dobiti pridruženih društava
+772 Prihodi od kamata
+7720 Prihodi od kamata na depozite i račune
+7721 Prihodi od kamata na dane zajmove
+7722 Prihodi od zateznih kamata
+7723 Prihodi od dugotrajnih ulaganja i zajmova @rdg:III.6
+773 Tečajne razlike @rdg:III.8
+7730 Pozitivne tečajne razlike
+774 Nerealizirani dobici @rdg:III.9
+7740 Rast fer vrijednosti financijske imovine
+775 Ostali financijski prihodi @rdg:III.10
+7750 Prihodi od dividendi i udjela u dobiti
+7751 Dobici od prodaje udjela i vrijednosnih papira
+7759 Drugi financijski prihodi
+776 Udio u dobiti pridruženih društava @rdg:V
+7760 Udio u dobiti pridruženih društava
+777 Udio u dobiti zajedničkih pothvata @rdg:VI
+7770 Udio u dobiti zajedničkih pothvata
+78 Ostali poslovni prihodi
+780 Ostali poslovni prihodi iz grupe @rdg:I.4
+7800 Ostali poslovni prihodi iz grupe
+781 Potpore i poticaji
+7810 Potpore za zapošljavanje
+7811 Potpore iz fondova EU-a
+7812 Ostale državne i lokalne potpore
+7813 Prihodi od potpora za dugotrajnu imovinu
+782 Prodaja dugotrajne imovine i otpada
+7820 Prihodi od prodaje dugotrajne imovine
+7821 Prihodi od prodaje materijala i otpada
+783 Viškovi i ukidanje umanjenja vrijednosti
+7830 Viškovi robe i materijala
+7831 Viškovi novca i ostale imovine
+7832 Ukidanje umanjenja vrijednosti imovine
+7833 Naplaćena otpisana potraživanja
+784 Ukidanje rezerviranja i otpis obveza
+7840 Prihodi od ukidanja rezerviranja
+7841 Prihodi od otpisa obveza
+785 Naknade i popusti
+7850 Naknade šteta od osiguranja
+7851 Ostale naknade šteta i odstupnine
+7852 Naknadno primljeni popusti
+7853 Naplaćeni troškovi opomena i sporova
+789 Drugi poslovni prihodi
+7890 Prihodi od plaće u naravi i privatne uporabe
+7891 Naknadno utvrđeni prihodi prošlih godina
+7892 Zaokruživanje i sitne razlike
+7899 Drugi poslovni prihodi
+8 Rezultat poslovanja
+80 Utvrđivanje rezultata
+800 Rezultat prije oporezivanja
+8000 Razlika prihoda i rashoda
+803 Porez na dobit
+8030 Porez na dobit tekuće godine
+8031 Odgođeni porez na dobit
+8032 Porez na prekomjernu profitnu maržu
+804 Rezultat nakon oporezivanja
+8040 Dobit ili gubitak nakon poreza
+9 Kapital, rezerve i izvanbilančni zapisi
+90 Temeljni kapital
+900 Temeljni kapital
+9000 Upisani temeljni kapital d.o.o.
+9001 Upisani dionički kapital
+9002 Upisani kapital j.d.o.o.
+9003 Ulozi u društvima osoba
+9004 Kapital obrtnika obveznika poreza na dobit
+9005 Zadružni udjeli
+9009 Kapital u postupku upisa
+91 Kapitalne rezerve
+910 Kapitalne rezerve
+9100 Uplate iznad nominalnog iznosa udjela i dionica
+9101 Dodatne uplate članova društva
+9109 Ostale kapitalne rezerve
+92 Rezerve iz dobiti
+921 Zakonske rezerve
+9210 Zakonske rezerve
+9211 Zakonske rezerve j.d.o.o.
+922 Rezerve za vlastite udjele i dionice
+9220 Rezerve za vlastite udjele i dionice
+923 Vlastiti udjeli i dionice @pasiva:A.III.3
+9230 Otkupljeni vlastiti udjeli
+9231 Otkupljene vlastite dionice
+924 Statutarne rezerve @pasiva:A.III.4
+9240 Statutarne rezerve
+925 Ostale rezerve
+9250 Ostale rezerve iz dobiti
+93 Revalorizacijske rezerve i rezerve fer vrijednosti
+930 Revalorizacijske rezerve
+9300 Revalorizacija nekretnina
+9301 Revalorizacija opreme i ostale imovine
+931 Rezerve fer vrijednosti
+9310 Fer vrijednost financijske imovine raspoložive za prodaju @pasiva:A.V.1
+9311 Zaštita novčanih tokova @pasiva:A.V.2
+9312 Zaštita neto ulaganja u inozemstvu @pasiva:A.V.3
+9313 Ostale rezerve fer vrijednosti @pasiva:A.V.4
+9314 Tečajne razlike iz preračuna inozemnog poslovanja @pasiva:A.V.5
+9315 Tečajne razlike iz preračuna u prezentacijsku valutu @pasiva:A.V.6
+94 Zadržana dobit i preneseni gubitak
+940 Zadržana dobit
+9400 Zadržana dobit iz prethodnih godina
+9401 Zadržana dobit koja se ne smije isplatiti
+941 Preneseni gubitak
+9410 Preneseni gubitak iz prethodnih godina
+95 Rezultat poslovne godine
+950 Dobit poslovne godine
+9500 Dobit poslovne godine
+951 Gubitak poslovne godine
+9510 Gubitak poslovne godine
+96 Manjinski interes
+960 Manjinski interes
+9600 Manjinski (nekontrolirajući) interes
+99 Izvanbilančni zapisi
+990 Izvanbilančna imovina i prava
+9900 Tuđa roba i materijal
+9901 Imovina u operativnom najmu
+9902 Primljena jamstva i mjenice
+9903 Ostali izvanbilančni zapisi, aktivni
+995 Izvanbilančne obveze
+9950 Obveze za tuđu robu i materijal
+9951 Obveze za imovinu u operativnom najmu
+9952 Dana jamstva i mjenice
+9953 Ostali izvanbilančni zapisi, pasivni

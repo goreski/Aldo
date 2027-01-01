@@ -1,0 +1,9 @@
+{
+	default_sni {$ALDO_DOMENA}
+}
+
+{$ALDO_DOMENA} {
+	{$ALDO_CERTIFIKAT}
+	encode
+	reverse_proxy aldo:4180
+}

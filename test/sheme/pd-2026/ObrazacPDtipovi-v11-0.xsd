@@ -1,0 +1,715 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns="http://e-porezna.porezna-uprava.hr/sheme/zahtjevi/ObrazacPD/v11-0"
+            xmlns:meta="http://e-porezna.porezna-uprava.hr/sheme/Metapodaci/v2-0"
+            xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+            xmlns:temeljni="http://e-porezna.porezna-uprava.hr/sheme/TemeljniTipovi/v2-1"
+            targetNamespace="http://e-porezna.porezna-uprava.hr/sheme/zahtjevi/ObrazacPD/v11-0"
+            elementFormDefault="qualified" version="11.0" id="ObrazacPDtipovi-v11-0" xml:lang="hr-HR">
+  <xsd:annotation>
+    <xsd:documentation>XML shema sadrži tipove koji definiraju sadržaj PD obrasca</xsd:documentation>
+  </xsd:annotation>
+  <xsd:import namespace="http://e-porezna.porezna-uprava.hr/sheme/TemeljniTipovi/v2-1" schemaLocation="TemeljniTipovi-v2-1.xsd"/>
+  <xsd:import namespace="http://e-porezna.porezna-uprava.hr/sheme/Metapodaci/v2-0" schemaLocation="ObrazacPDmetapodaci-v11-0.xsd"/>
+  <xsd:complexType name="sObrazacPD">
+    <xsd:annotation>
+      <xsd:documentation>Struktura PD obrasca</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element ref="meta:Metapodaci"/>
+      <xsd:element name="Zaglavlje" type="sZaglavlje">
+        <xsd:annotation>
+          <xsd:documentation>Zaglavlje obrasca</xsd:documentation>
+        </xsd:annotation>
+        <xsd:unique name="OIB">
+          <xsd:selector xpath="Obveznik | ObracunSastavio/PoslovniSubjekt"/>
+          <xsd:field xpath="OIB"/>
+        </xsd:unique>
+      </xsd:element>
+      <xsd:element name="Tijelo" type="sTijelo">
+        <xsd:annotation>
+          <xsd:documentation>Tijelo obrasca</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+    <xsd:attribute name="verzijaSheme" use="required" fixed="11.0"/>
+  </xsd:complexType>
+  <xsd:complexType name="sZaglavlje">
+    <xsd:annotation>
+      <xsd:documentation>Zaglavlje obrasca</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Razdoblje" type="sRazdoblje">
+        <xsd:annotation>
+          <xsd:documentation>Razdoblje za koji se podnosi obrazac</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="Oznaka" minOccurs="0">
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="1"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="Obveznik" type="sPoslovniSubjektProsireno">
+        <xsd:annotation>
+          <xsd:documentation>Podaci o poslovnom subjektu za koji se podnosi obrazac</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="BrojZaposlenih">
+        <xsd:annotation>
+          <xsd:documentation>Broj zaposlenih na osnovi stvarnih sati rada na kraju poreznog razdoblja
+          </xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[\d]*"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="Racuni">
+        <xsd:annotation>
+          <xsd:documentation>racuni kod ovlastenih..</xsd:documentation>
+        </xsd:annotation>
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="Racun" type="sRacun" minOccurs="0" maxOccurs="100"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sTijelo">
+    <xsd:annotation>
+      <xsd:documentation>Tijelo obrasca</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Podatak1" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak2" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak3" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak4" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak5" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak6" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak7" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak8" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak9" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak11" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak12" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak13" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak14" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak15" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak16" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak17" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak18" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak19" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak20" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak21" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak22" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak23" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak24" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak25" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak26" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak27" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak28" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak29" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak30" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak31" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak32" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak33" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak33a" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak34" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak341" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak342" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak35" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak36" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak37" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak38" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak39" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak40" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak41" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak42" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak43" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak44" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak45" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak46" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak47" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak49" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak491" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak492" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak493" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak494" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak50" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak501" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak502" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak503" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak51" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak52" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak53" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak54" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak55" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak56" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak57" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak58" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak59" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina10" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP10" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina09" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG09" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO09" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU09" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP09" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP09" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina08" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG08" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO08" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU08" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP08" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP08" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina07" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG07" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO07" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU07" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP07" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP07" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina06" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG06" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO06" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU06" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP06" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP06" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina05" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG05" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO05" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU05" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP05" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP05" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina04" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG04" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO04" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU04" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP04" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP04" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina03" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG03" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO03" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU03" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP03" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP03" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina02" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG02" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO02" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU02" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP02" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP02" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina01" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG01" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO01" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU01" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP01" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP01" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Godina00" type="tGodina" minOccurs="0"/>
+      <xsd:element name="PodatakPG00" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakDO00" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGU00" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGPPP00" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="PodatakGP00" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak110" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak111" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak112" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak120" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak130" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Primatelji" type="sPrimatelji" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Primatelji darovanja</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="Podatak140" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Podatak150" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="IzjavaPodnosenjePdipo" type="sIzjavaPdipo" minOccurs="0"/>
+      <xsd:element name="PovratPoreza" type="sPovratPoreza" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Zahtjev za povrat, preknjižbu i/ili ustup više uplaćenog poreza</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+
+  <xsd:simpleType name="tBrojRacuna">
+    <xsd:annotation>
+      <xsd:documentation>Broj računa, nacionalni račun mora biti duljine 21, inozemni od 15 do maks. 34 znaka</xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:string">
+      <xsd:minLength value="15"/>
+      <xsd:maxLength value="34"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="tSwiftBicCode">
+    <xsd:annotation>
+      <xsd:documentation>SWIFT/BIC kod banke, 8 do 11 znakova</xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:string">
+      <xsd:minLength value="8"/>
+      <xsd:maxLength value="11"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:complexType name="sPovratNaRacun">
+    <xsd:annotation>
+      <xsd:documentation>Račun na koji se vraća porez</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="BrojRacuna" type="tBrojRacuna" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Broj računa za povrat</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="NazivBanke" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Naziv banke, do 100 znakova</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="SwiftBicCode" type="tSwiftBicCode" minOccurs="0"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPreknjizenje">
+    <xsd:annotation>
+      <xsd:documentation>Jedna stavka preknjižbe na buduće obveze</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="VrstaPrihodaSifra">
+        <xsd:annotation>
+          <xsd:documentation>Šifra vrste prihoda za preknjiženje na buduće obveze</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="6"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="VrstaPrihodaNaziv">
+        <xsd:annotation>
+          <xsd:documentation>Naziv vrste prihoda za preknjiženje na buduće obveze</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="PosebniPostupakSifra">
+        <xsd:annotation>
+          <xsd:documentation>Šifra posebnog postupka</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="2"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="PosebniPostupakNaziv">
+        <xsd:annotation>
+          <xsd:documentation>Naziv posebnog postupka</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="OpcinaRacunaSifra" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Šifra općine računa</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="5"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="OpcinaRacunaNaziv" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Naziv općine računa</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="150"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="TuristickaZajednicaSifra" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Šifra turističke zajednice</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="5"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="TuristickaZajednicaNaziv" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Naziv turističke zajednice</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="250"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="OznakaJOPPDIzvjesca" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Oznaka JOPPD izvješća, 5 znakova</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="5"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="IznosZaPreknjizenje" type="temeljni:tDecimal15-2">
+        <xsd:annotation>
+          <xsd:documentation>Iznos za preknjiženje, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPreknjizenjeNaBuduceObveze">
+    <xsd:annotation>
+      <xsd:documentation>Preknjižba na buduće obveze</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Preknjizenje" type="sPreknjizenje" minOccurs="0" maxOccurs="unbounded"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sUstupRacun">
+    <xsd:annotation>
+      <xsd:documentation>Jedna stavka ustupa po računu</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="OibPrimateljaUstupa" type="temeljni:tOIB"/>
+      <xsd:element name="NazivImePrezime">
+        <xsd:annotation>
+          <xsd:documentation>Naziv ili ime i prezime primatelja ustupa, do 200 znakova</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="200"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="BrojRacuna" type="tBrojRacuna">
+      </xsd:element>
+      <xsd:element name="NazivBanke" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Naziv banke, do 100 znakova</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="SwiftBicCode" type="tSwiftBicCode" minOccurs="0">
+      </xsd:element>
+      <xsd:element name="IznosZaUstup" type="temeljni:tDecimal15-2">
+        <xsd:annotation>
+          <xsd:documentation>Iznos za ustup, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sUstupPoRacunima">
+    <xsd:annotation>
+      <xsd:documentation>Ustup po računima</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="UstupRacun" type="sUstupRacun" minOccurs="0" maxOccurs="unbounded"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sUstupPrihod">
+    <xsd:annotation>
+      <xsd:documentation>Jedna stavka ustupa za istu vrstu prihoda</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="OibPrimateljaUstupa" type="temeljni:tOIB"/>
+      <xsd:element name="NazivImePrezime">
+        <xsd:annotation>
+          <xsd:documentation>Naziv ili ime i prezime primatelja ustupa, do 200 znakova</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="200"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="VrstaPrihodaSifra">
+        <xsd:annotation>
+          <xsd:documentation>Šifra vrste prihoda za preknjiženje na buduće obveze</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="6"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="VrstaPrihodaNaziv">
+        <xsd:annotation>
+          <xsd:documentation>Naziv vrste prihoda za preknjiženje na buduće obveze</xsd:documentation>
+        </xsd:annotation>
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="IznosZaUstup" type="temeljni:tDecimal15-2">
+        <xsd:annotation>
+          <xsd:documentation>Iznos za ustup, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sUstupZaIstuVrstuPrihoda">
+    <xsd:annotation>
+      <xsd:documentation>Ustup za istu vrstu prihoda</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="UstupPrihod" type="sUstupPrihod" minOccurs="0" maxOccurs="unbounded"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPovratPoreza">
+    <xsd:annotation>
+      <xsd:documentation>Povrat, preknjižba i ustup više uplaćenog poreza</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Povrat" type="t0ili1" minOccurs="0"/>
+      <xsd:element name="Preknjizenje" type="t0ili1" minOccurs="0"/>
+      <xsd:element name="Ustup" type="t0ili1" minOccurs="0"/>
+      <xsd:element name="IznosZaPovrat" type="temeljni:tDecimal15-2" minOccurs="0"/>
+      <xsd:element name="IznosZaPreknjizenje" type="temeljni:tDecimal15-2" minOccurs="0"/>
+      <xsd:element name="IznosZaUstup" type="temeljni:tDecimal15-2" minOccurs="0"/>
+      <xsd:element name="UkupanIznosZaUstupRacun" type="temeljni:tDecimal15-2" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Ukupan iznos za ustup, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="UkupanIznosZaUstupPrihod" type="temeljni:tDecimal15-2" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Ukupan iznos za ustup, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="UkupanIznosZaPreknjizenje" type="temeljni:tDecimal15-2" minOccurs="0">
+        <xsd:annotation>
+          <xsd:documentation>Ukupan iznos za preknjiženje, numeričko polje, 2 decimale (15 + 2)</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="PovratNaRacun" type="sPovratNaRacun" minOccurs="0"/>
+      <xsd:element name="PreknjizenjeNaBuduceObveze" type="sPreknjizenjeNaBuduceObveze" minOccurs="0"/>
+      <xsd:element name="UstupPoRacunima" type="sUstupPoRacunima" minOccurs="0"/>
+      <xsd:element name="UstupZaIstuVrstuPrihoda" type="sUstupZaIstuVrstuPrihoda" minOccurs="0"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sRazdoblje">
+    <xsd:annotation>
+      <xsd:documentation>Struktura razdoblja (vremenski period)</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="DatumOd" type="xsd:date">
+        <xsd:annotation>
+          <xsd:documentation>Početni datum</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="DatumDo" type="xsd:date">
+        <xsd:annotation>
+          <xsd:documentation>Završni datum</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sAdresa">
+    <xsd:annotation>
+      <xsd:documentation>Adresa</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Mjesto" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+        <xsd:annotation>
+          <xsd:documentation>Naziv mjesta</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="Ulica" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+        <xsd:annotation>
+          <xsd:documentation>Naziv ulice</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="Broj" type="temeljni:tAdresaBroj">
+        <xsd:annotation>
+          <xsd:documentation>Kućni broj</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPoslovniSubjektProsireno">
+    <xsd:annotation>
+      <xsd:documentation>Podaci o poslovnom subjektu, prošireno s šifrom djelatnosti i adresom</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:choice>
+        <xsd:sequence>
+          <xsd:element name="Ime" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+            <xsd:annotation>
+              <xsd:documentation>Ime ili naziv poslovnog subjekta</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+          <xsd:element name="Prezime" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+            <xsd:annotation>
+              <xsd:documentation>Prezime poslovnog subjekta</xsd:documentation>
+            </xsd:annotation>
+          </xsd:element>
+        </xsd:sequence>
+        <xsd:element name="Naziv" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+          <xsd:annotation>
+            <xsd:documentation>Naziv poslovnog subjekta</xsd:documentation>
+          </xsd:annotation>
+        </xsd:element>
+      </xsd:choice>
+      <xsd:element name="OIB" type="temeljni:tOIB">
+        <xsd:annotation>
+          <xsd:documentation>OIB poslovnog subjekta</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="SifraDjelatnosti" type="tSifraDjelatnosti"/>
+      <xsd:element name="Adresa" type="sAdresa"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sIsporuka">
+    <xsd:annotation>
+      <xsd:documentation>Isporuka, sadrži vrijednost i porez</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Vrijednost" type="temeljni:tDecimal15-2"/>
+      <xsd:element name="Porez" type="temeljni:tDecimal15-2"/>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sRacun">
+    <xsd:annotation>
+      <xsd:documentation>Račun, struktura jednog bankovnog računa</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="BrojRacuna">
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="25"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="NazivInstitucije">
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:maxLength value="100"/>
+            <xsd:minLength value="2"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+      <xsd:element name="SjedisteInstitucije">
+        <xsd:simpleType>
+          <xsd:restriction base="xsd:string">
+            <xsd:minLength value="2"/>
+            <xsd:maxLength value="50"/>
+          </xsd:restriction>
+        </xsd:simpleType>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPrimatelji">
+    <xsd:annotation>
+      <xsd:documentation>Primatelji darovanja</xsd:documentation>
+    </xsd:annotation>
+    <xsd:sequence>
+      <xsd:element name="Primatelj" type="sPrimatelj" minOccurs="0" maxOccurs="unbounded">
+        <xsd:annotation>
+          <xsd:documentation>Primatelj darova</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:complexType name="sPrimatelj">
+    <xsd:sequence>
+      <xsd:element name="NazivPrimatelja" type="temeljni:tOgraniceniZnakovniNizMin2Max128">
+        <xsd:annotation>
+          <xsd:documentation>Naziv primatelja</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="OibPrimatelja" type="temeljni:tOIB">
+        <xsd:annotation>
+          <xsd:documentation>Oib primatelja</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+      <xsd:element name="IznosDarovanja" type="temeljni:tDecimal15-2">
+        <xsd:annotation>
+          <xsd:documentation>Iznos darovanja</xsd:documentation>
+        </xsd:annotation>
+      </xsd:element>
+    </xsd:sequence>
+  </xsd:complexType>
+  <xsd:simpleType name="tNapomena">
+    <xsd:annotation>
+      <xsd:documentation>Napomena (maks. 500 znakova)</xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:string">
+      <xsd:maxLength value="500"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="tSifraDjelatnosti">
+    <xsd:annotation>
+      <xsd:documentation>Šifra djelatnosti, peteroznamenkasti cijeli broj ili prazan string ako je šifra opcionalna
+      </xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:string">
+      <xsd:pattern value="[0-9]{5}|^$"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="tGodina">
+    <xsd:annotation>
+      <xsd:documentation>Godina</xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:integer">
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="sEmptyString">
+    <xsd:restriction base="xsd:string">
+      <xsd:length value="0"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="t0ili1">
+    <xsd:annotation>
+      <xsd:documentation>Checkbox Da/Ne</xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="0"/>
+      <xsd:enumeration value="1"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+  <xsd:simpleType name="sIzjavaPdipo">
+    <xsd:union memberTypes="t0ili1 sEmptyString"/>
+  </xsd:simpleType>
+  <xsd:simpleType name="tNonNegativeDecimal5-3">
+    <xsd:annotation>
+      <xsd:documentation>Nenegativni decimalni broj s 3 znamenke (5 znamenki ukupno uključivši do tri decimalna
+        mjesta)
+      </xsd:documentation>
+    </xsd:annotation>
+    <xsd:restriction base="xsd:decimal">
+      <xsd:totalDigits value="5"/>
+      <xsd:fractionDigits value="3"/>
+      <xsd:minInclusive value="0"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+</xsd:schema>

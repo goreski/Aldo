@@ -1,0 +1,43 @@
+name: Rezultat probe
+description: Isprobali ste fiskalizaciju, ePoreznu, instalaciju ili nešto drugo s popisa proba
+title: "Proba: "
+body:
+  - type: markdown
+    attributes:
+      value: Prijava je javna. Ne prilažite certifikate, ključeve, lozinke, izvorne datoteke ni snimke sa stvarnim podacima.
+  - type: input
+    id: sto
+    attributes:
+      label: Što ste isprobali
+      placeholder: Fiskalizacija računa u testnoj okolini
+    validations:
+      required: true
+  - type: dropdown
+    id: ishod
+    attributes:
+      label: Je li uspjelo
+      options:
+        - Da
+        - Djelomično
+        - Ne
+    validations:
+      required: true
+  - type: input
+    id: verzija
+    attributes:
+      label: Verzija Alda i operacijski sustav
+      description: Verzija piše u podnožju.
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Kako je prošlo
+      description: Ako je stalo, na kojem koraku i što je pisalo. Nazive, OIB-e, brojeve računa i iznose prvo izbrišite.
+  - type: checkboxes
+    id: podaci
+    attributes:
+      label: Prije slanja
+      options:
+        - label: U prijavi nema stvarnih podataka, certifikata, lozinki ni ključeva.
+          required: true

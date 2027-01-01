@@ -1,0 +1,23 @@
+services:
+  aldo:
+    environment: { NODE_EXTRA_CA_CERTS: /izdavatelj/caddy/pki/authorities/local/root.crt }
+    volumes: ["izdavatelj:/izdavatelj:ro"]
+    user: root
+    cap_add: [DAC_OVERRIDE]
+  izdavatelj:
+    image: caddy:2-alpine
+    configs: [{ source: izdavatelj, target: /etc/caddy/Caddyfile }]
+    volumes: ["izdavatelj:/data"]
+    networks: { default: { aliases: [izdavatelj.test] } }
+    healthcheck: { test: [CMD, test, -s, /data/caddy/pki/authorities/local/root.crt], interval: 1s }
+  https:
+    depends_on: { izdavatelj: { condition: service_healthy } }
+    environment:
+      ALDO_CERTIFIKAT: "tls {\n ca https://izdavatelj.test/acme/local/directory\n ca_root /izdavatelj/caddy/pki/authorities/local/root.crt\n}"
+    volumes: ["izdavatelj:/izdavatelj:ro"]
+    networks: { default: { aliases: ["${DOMENA_VODI:-aldo.proba.hr}"] } }
+configs:
+  izdavatelj:
+    content: "izdavatelj.test {\n tls internal\n acme_server\n}\n"
+volumes:
+  izdavatelj:

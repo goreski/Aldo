@@ -1,0 +1,16 @@
+node_modules
+dist
+dist-most
+podaci*
+backup
+.aldo-nova*
+namizje/node_modules
+namizje/program
+namizje/instalacije
+namizje/nova
+**/.env
+server/aldo-certifikat.crt
+server/.neuspjela
+server/.nadogradnja
+server/nadogradnja.txt
+dist-proba

@@ -1,0 +1,34 @@
+appId: io.github.goreski.aldo
+productName: Aldo
+copyright: © Goran Oreški i zajednica, AGPL-3.0
+directories: { app: program, buildResources: ikone, output: instalacije }
+npmRebuild: false
+electronLanguages: [hr, en, en-US, en-GB]
+files:
+  - "**/*"
+  - "!**/*.{map,md,d.ts,d.mts,d.cts}"
+publish: { provider: github, owner: goreski, repo: Aldo }
+win:
+  target: nsis
+  artifactName: Aldo-Windows.${ext}
+nsis:
+  oneClick: true
+  perMachine: false
+  deleteAppDataOnUninstall: false
+  installerLanguages: [hr_HR, en_US]
+mac:
+  target: dmg
+  icon: ikone/mac.png
+  category: public.app-category.finance
+  artifactName: Aldo-Mac-${arch}.${ext}
+  identity: "-"
+  hardenedRuntime: false
+  notarize: false
+linux:
+  syncDesktopName: true
+  target: [deb, AppImage]
+  category: Office
+  synopsis: Knjigovodstvo
+  artifactName: Aldo-Linux.${ext}
+deb:
+  packageName: aldo
